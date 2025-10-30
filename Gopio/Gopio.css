@@ -1,0 +1,142 @@
+.header{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 20;
+    
+}
+
+.background{
+    background-image: url("https://i.natgeofe.com/n/1c40801f-ea2a-4d25-b1d2-a01f53c4d364/01-sergey-gorshkov-wildlife-photographer-of-the-year-2020.jpg");
+    height: 100vh;
+    width:100vw;
+    background-size: cover;
+}
+
+.top_header_bg{
+    background-image: url("https://bigcatsindia.com/wp-content/uploads/2019/05/national-parks-for-wildlife-photography.jpg");
+    height: 20vh;
+    width:100vw;
+}
+
+.top_para{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-align: center;
+    text-shadow: 20;
+}
+.card1{
+    background-image: url("https://cdn.tripuntold.com/media/photos/location/2020/10/12/abd7cff7-d941-4024-b0c4-24aa8c557580.jpg");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+.marr{
+  padding: 30px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.card_head{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    text-align: top;
+  
+    
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.card11{
+    background-image: url("https://www.shutterstock.com/image-photo/female-tigress-sundari-bandipur-tiger-600nw-2604387261.jpg");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+.card12{
+    background-image: url("https://res.cloudinary.com/roundglass/image/upload/v1576671858/roundglass/sustain/Nagarhole_Chital_Sanjay-Krishna-CC-BY-SA-4.0-copy_jwuljm.jpg");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+.card13{
+    background-image: url("https://api.avathi.com/images/66c5afdc676696001d49cfe5_1735275429.jpg");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+.card14{
+    background-image: url("https://s7ap1.scene7.com/is/image/incredibleindia/dandeli-national-park-dharwad-karnataka-2-attr-hero?qlt=82&ts=1726720288750");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+.card15{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFgGKQRY_6T91Of3GO7E_c_a28SM7svnXCGw&s");
+    height: 30vh;
+    width:22vw;
+    background-size: cover;
+    border-radius: 20px;
+    
+}
+
+/* --- Hover Zoom Effect --- */
+.gallery div {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.gallery div:hover {
+  transform: scale(1.05);
+}
+
+/* --- Modal Popup Styling --- */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  display: block;
+  margin: 5% auto;
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #ff4d4d;
+}
